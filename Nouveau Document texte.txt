@@ -1,0 +1,1 @@
+Votre tâche consiste à le réparer, à le remanier et à le préparer à la réutilisation Transformez-le en un composant personnalisable (par exemple, Carte(titre, prix, caractéristiques))
